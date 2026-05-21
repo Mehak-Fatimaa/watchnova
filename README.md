@@ -1,8 +1,6 @@
 # ⌚ WatchNova | Luxury Horology Experience
 
-WatchNova is a premium, high-performance web experience showcasing exceptional luxury timepieces. Built with Next.js, Framer Motion, and GSAP, it offers a seamless and immersive journey into the world of horological excellence.
-
-![WatchNova Preview](https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=1200)
+WatchWebsite is a luxury watch e-commerce web application built with a modern JavaScript stack. The site showcases high-end timepieces with cinematic animations, interactive scroll sequences, and a premium visual experience designed for luxury watch consumers.
 
 ## ✨ Features
 
